@@ -1,0 +1,42 @@
+SLOTS = ["10_12", "12_02", "02_04", "04_06"]
+
+SAFE_CATEGORICAL_COLUMNS = [
+    "area",
+    "pin_code_cluster",
+    "address_type",
+    "initial_sender_slot",
+    "candidate_slot",
+]
+
+FEATURE_COLUMNS = [
+    "area_encoded",
+    "pin_code_cluster_encoded",
+    "address_type_encoded",
+    "initial_sender_slot_encoded",
+    "candidate_slot_encoded",
+    "day_of_week",
+    "week_of_month",
+    "is_weekend",
+    "attempt_number",
+    "previous_failed_attempts",
+    "days_from_booking_to_delivery",
+    "slot_is_initial_sender_choice",
+    "customer_prev_deliveries",
+    "customer_prev_success_rate",
+    "customer_prev_slot_deliveries",
+    "customer_prev_slot_success_rate",
+    "customer_prev_change_rate",
+    "area_prev_slot_deliveries",
+    "area_prev_slot_success_rate",
+    "address_prev_slot_deliveries",
+    "address_prev_slot_success_rate",
+    "pin_prev_slot_deliveries",
+    "pin_prev_slot_success_rate",
+    "global_prev_slot_deliveries",
+    "global_prev_slot_success_rate",
+    "customer_slot_lift",
+    "area_slot_lift",
+    "address_slot_lift",
+    "pin_slot_lift",
+    "cold_start_customer_flag",
+]
